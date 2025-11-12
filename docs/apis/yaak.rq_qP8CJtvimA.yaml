@@ -1,0 +1,26 @@
+type: http_request
+model: http_request
+id: rq_qP8CJtvimA
+createdAt: 2025-10-20T18:11:27.012883439
+updatedAt: 2025-10-21T17:11:06.866200030
+workspaceId: wk_6h3yuuLaPr
+folderId: fl_QR7569U6go
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: get user
+sortPriority: -1760792804784.999
+url: ${[ base_url ]}/api/v1/users/:user_id
+urlParameters:
+- enabled: true
+  name: :user_id
+  value: '1'
+  id: 33xIhsW5Hr
+- enabled: true
+  name: ''
+  value: ''
+  id: W5TxvARTN7

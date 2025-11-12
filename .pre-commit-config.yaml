@@ -1,0 +1,35 @@
+repos:
+  - repo: local
+    hooks:
+      - id: isort
+        name: isort (sort imports alphabetically, and automatically separated into sections)
+        entry: isort
+        language: python
+        types: [python]
+      - id: autoflake
+        name: autoflake (Removes unused imports and unused variables)
+        entry: autoflake
+        language: python
+        types: [python]
+      - id: ruff-format
+        name: ruff-format (Formatter)
+        entry: ruff format
+        language: python
+        types: [python]
+        fail_fast: true
+      - id: myp
+        name: mypy (static type checker)
+        entry: mypy
+        language: system
+        types : [python]
+        require_serial: true
+        fail_fast: true
+      - id: pylint
+        name: pylint (Python code static checker)
+        entry: pylint src/ config/
+        exclude: ^migrations/
+        language: system
+        types: [python]
+        require_serial: true
+        pass_filenames: false
+

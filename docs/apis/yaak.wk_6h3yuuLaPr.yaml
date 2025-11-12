@@ -1,0 +1,14 @@
+type: workspace
+model: workspace
+id: wk_6h3yuuLaPr
+createdAt: 2025-10-18T13:04:18.770112610
+updatedAt: 2025-10-18T13:04:18.770113320
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: fastapi-cc-dev
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0

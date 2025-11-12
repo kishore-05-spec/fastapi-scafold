@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_iKrJq69UNY
+createdAt: 2025-10-18T13:06:44.785984403
+updatedAt: 2025-10-20T18:11:19.468413460
+workspaceId: wk_6h3yuuLaPr
+folderId: fl_QR7569U6go
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: get current user
+sortPriority: -1760792804785.0
+url: ${[ base_url ]}/users/me
+urlParameters: []

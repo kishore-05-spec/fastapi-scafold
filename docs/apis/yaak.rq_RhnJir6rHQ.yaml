@@ -1,0 +1,106 @@
+type: http_request
+model: http_request
+id: rq_RhnJir6rHQ
+createdAt: 2025-10-27T16:19:39.215673082
+updatedAt: 2025-10-27T16:19:39.215673822
+workspaceId: wk_6h3yuuLaPr
+folderId: fl_QR7569U6go
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers:
+- enabled: true
+  name: accept
+  value: application/json
+  id: null
+- enabled: true
+  name: accept-language
+  value: en-US,en;q=0.6
+  id: null
+- enabled: true
+  name: cache-control
+  value: no-cache
+  id: null
+- enabled: true
+  name: pragma
+  value: no-cache
+  id: null
+- enabled: true
+  name: priority
+  value: u=1, i
+  id: null
+- enabled: true
+  name: referer
+  value: https://steamdb.info/app/1817230/charts/
+  id: null
+- enabled: true
+  name: sec-ch-ua
+  value: '"Brave";v="141", "Not?A_Brand";v="8", "Chromium";v="141"'
+  id: null
+- enabled: true
+  name: sec-ch-ua-arch
+  value: '"x86"'
+  id: null
+- enabled: true
+  name: sec-ch-ua-bitness
+  value: '"64"'
+  id: null
+- enabled: true
+  name: sec-ch-ua-full-version-list
+  value: '"Brave";v="141.0.0.0", "Not?A_Brand";v="8.0.0.0", "Chromium";v="141.0.0.0"'
+  id: null
+- enabled: true
+  name: sec-ch-ua-mobile
+  value: ?0
+  id: null
+- enabled: true
+  name: sec-ch-ua-model
+  value: '""'
+  id: null
+- enabled: true
+  name: sec-ch-ua-platform
+  value: '"Linux"'
+  id: null
+- enabled: true
+  name: sec-ch-ua-platform-version
+  value: '"6.17.5"'
+  id: null
+- enabled: true
+  name: sec-fetch-dest
+  value: empty
+  id: null
+- enabled: true
+  name: sec-fetch-mode
+  value: cors
+  id: null
+- enabled: true
+  name: sec-fetch-site
+  value: same-origin
+  id: null
+- enabled: true
+  name: sec-gpc
+  value: '1'
+  id: null
+- enabled: true
+  name: user-agent
+  value: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+  id: null
+- enabled: true
+  name: x-requested-with
+  value: XMLHttpRequest
+  id: null
+- enabled: true
+  name: Cookie
+  value: __Host-steamdb=8683249-28db9ca391fda7abeb1c76454fd9e860f14fffc7; cf_clearance=qRwDuxo9jOU.JMba5pI705kChywT.A7Xc53hbIYxQJ4-1761581375-1.2.1.1-RFpf19RbHn52DjpFW4PxbSQ.0YbuwQf50dNhScGM8ANLIJ8qgcxaojHAObSFuPbk2UcaDN4Pe26Ru3RrE6qLRdq9btJ7h4dM1gw3kaR7JA3s0Dcz3kCYAwb0HTdgcWc3LLlddzw_3HFHJ.4jtl2aTYxetZ0wU054JMJAeYBmJm.lz.IM6aZ.wg.2MoXRjap96wtiiTbMmJeoBugGS3ycvLfPzrpG71wnCpzjGzJKb1taN3VmERy5CUivDU8IF4t.
+  id: null
+method: GET
+name: ''
+sortPriority: 0.0
+url: https://steamdb.info/api/GetGraphMaxLoggedIn/
+urlParameters:
+- enabled: true
+  name: appid
+  value: '1817230'
+  id: null
